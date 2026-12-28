@@ -31,8 +31,4 @@ Or build it yourself with only the Command Line Tools: `./build.sh`
 - No network access, no account, no tracking, no dependencies.
 - `Fridge.app/Contents/MacOS/Fridge --selftest` runs the checks in a temporary folder.
 
-## Монголоор
-
-Downloads хавтас чинь хөргөгч болно. Файлууд хуучрах тусам өнгөө алдаж, 30 хоноод муудна. Муудсаныг нэг товчоор Trash руу хаяна, буцааж болно. Хадгалах файлаа хөлдөөгчид чирж оруулбал муудахгүй. Цэс нь системийн хэлээр гарна.
-
 MIT license.
